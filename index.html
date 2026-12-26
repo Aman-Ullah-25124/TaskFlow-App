@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TaskFlow | To-Do App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+<header>
+ <div class="logo">Task<span>Flow.</span></div>
+ <p>Stay organized. Get things done.</p>
+</header>
+
+<form class="input-area" id="taskForm">
+ <input id="taskInput" type="text" placeholder="Add a new task..." autocomplete="off">
+ <button class="add-btn" type="submit">+</button>
+</form>
+
+<section class="stats">
+ <div class="stats-top">
+  <div><strong>Today's Tasks</strong><p class="muted">Your progress</p></div>
+  <strong id="progressText">0 of 0 completed</strong>
+ </div>
+ <div class="progress"><div class="progress-fill" id="progressFill"></div></div>
+</section>
+
+<section class="task-list" id="taskList"></section>
+
+<div class="footer">
+ <span id="totalTasks">Total Tasks: 0</span>
+ <button class="clear" id="clearAll">Clear All</button>
+</div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
